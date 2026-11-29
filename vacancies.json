@@ -2,8 +2,24 @@
   "sources": {
     "hh-ml": {
       "market": "ru",
-      "checkedAt": "2026-11-28T15:38:44.948232+00:00",
+      "checkedAt": "2026-11-29T15:40:00.009898+00:00",
       "jobs": [
+        {
+          "title": "Senior ML Engineer",
+          "organization": "Альфа-Селлер Технологии",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139169309",
+          "field": "ml",
+          "published": "2026-11-29T11:35:46.296000+00:00"
+        },
+        {
+          "title": "DS\\ML Инженер",
+          "organization": "РНПК",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139671287",
+          "field": "ml",
+          "published": "2026-11-29T07:30:26.604000+00:00"
+        },
         {
           "title": "ML-инженер / AI Research Engineer (анализ музыки и генерация видео)",
           "organization": "Боронд, Группа компаний",
@@ -11,28 +27,12 @@
           "url": "https://hh.ru/vacancy/139541536",
           "field": "ml",
           "published": "2026-11-28T13:06:53.551000+00:00"
-        },
-        {
-          "title": "Senior ML Engineer / Data Scientist",
-          "organization": "Назаренко Дмитрий Денисович",
-          "location": "Фокино (Брянская область)",
-          "url": "https://hh.ru/vacancy/139912054",
-          "field": "ml",
-          "published": "2026-11-27T09:02:59.117000+00:00"
-        },
-        {
-          "title": "ML -инженер (CV)",
-          "organization": "КИТТ",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/135928560",
-          "field": "ml",
-          "published": "2026-11-26T11:41:13.031000+00:00"
         }
       ]
     },
     "hh-model": {
       "market": "ru",
-      "checkedAt": "2026-11-28T15:38:44.681139+00:00",
+      "checkedAt": "2026-11-29T15:39:59.971915+00:00",
       "jobs": [
         {
           "title": "Учитель / Преподаватель программирования, математического моделирования и IT, колледж",
@@ -62,67 +62,67 @@
     },
     "hh-data": {
       "market": "ru",
-      "checkedAt": "2026-11-28T15:38:44.840222+00:00",
+      "checkedAt": "2026-11-29T15:40:00.011105+00:00",
       "jobs": [
         {
-          "title": "Руководитель направления / Аналитик данных",
-          "organization": "АО \"Мосэнергосбыт\" (Энергосбыт, ЕИРЦ, НЭСК)",
+          "title": "Аналитик данных (прогнозирование цепей поставок)",
+          "organization": "Компания «СПОРТМАСТЕР», Управление бизнесами",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139854940",
+          "url": "https://hh.ru/vacancy/138567315",
           "field": "data",
-          "published": "2026-11-28T13:06:26.556000+00:00"
+          "published": "2026-11-29T12:56:22.721000+00:00"
         },
         {
-          "title": "Аналитик данных",
-          "organization": "HeadHunter::Бизнес аналитики",
+          "title": "Аналитик данных (e-commerce / маркетплейсы)",
+          "organization": "Созвездие Красоты - Smart Buy",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/137444823",
+          "url": "https://hh.ru/vacancy/139699863",
           "field": "data",
-          "published": "2026-11-28T11:49:29.170000+00:00"
+          "published": "2026-11-29T12:06:41.541000+00:00"
         },
         {
-          "title": "Бизнес-аналитик / Аналитик данных",
-          "organization": "WellFoods",
-          "location": "Казань",
-          "url": "https://hh.ru/vacancy/139457583",
+          "title": "GenAI LLM инженер / Аналитик данных middle / RAG + Python + SQL / Инженер данных",
+          "organization": "Мейджерпак Рус",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139169792",
           "field": "data",
-          "published": "2026-11-28T07:15:01.250000+00:00"
+          "published": "2026-11-29T11:43:43.663000+00:00"
         }
       ]
     },
     "hh-education": {
       "market": "ru",
-      "checkedAt": "2026-11-28T15:38:44.730680+00:00",
+      "checkedAt": "2026-11-29T15:39:59.991811+00:00",
       "jobs": [
-        {
-          "title": "Преподаватель по математике",
-          "organization": "Пихотина Лариса Викторовна",
-          "location": "Брянск",
-          "url": "https://hh.ru/vacancy/139949256",
-          "field": "education",
-          "published": "2026-11-28T14:41:04.801000+00:00"
-        },
-        {
-          "title": "Учитель математики (алгебра, геометрия), 5–11 классы",
-          "organization": "ЦСО Могу и Буду",
-          "location": "Тюмень",
-          "url": "https://hh.ru/vacancy/139949138",
-          "field": "education",
-          "published": "2026-11-28T14:04:55.390000+00:00"
-        },
         {
           "title": "Учитель математики",
           "organization": "МБОУ Средняя общеобразовательная школа 12",
           "location": "Бийск",
           "url": "https://hh.ru/vacancy/134878940",
           "field": "education",
-          "published": "2026-11-28T14:01:00.734000+00:00"
+          "published": "2026-11-29T14:01:33.586000+00:00"
+        },
+        {
+          "title": "Учитель математики",
+          "organization": "ГБОУ школа №707 Невского района Санкт-Петербурга",
+          "location": "Санкт-Петербург",
+          "url": "https://hh.ru/vacancy/139954917",
+          "field": "education",
+          "published": "2026-11-29T14:00:25.432000+00:00"
+        },
+        {
+          "title": "Учитель математики",
+          "organization": "Эпиграф, Школа, НОУ",
+          "location": "Санкт-Петербург",
+          "url": "https://hh.ru/vacancy/139164088",
+          "field": "education",
+          "published": "2026-11-29T13:00:51.566000+00:00"
         }
       ]
     },
     "physicsx": {
       "market": "international",
-      "checkedAt": "2026-11-28T15:38:44.786454+00:00",
+      "checkedAt": "2026-11-29T15:40:00.246949+00:00",
       "jobs": [
         {
           "title": "Senior Research Machine Learning Engineer",
@@ -152,7 +152,7 @@
     },
     "constructorknowledgelabs": {
       "market": "international",
-      "checkedAt": "2026-11-28T15:38:44.803090+00:00",
+      "checkedAt": "2026-11-29T15:40:00.241565+00:00",
       "jobs": [
         {
           "title": "Quantum Physicist — Simulation and Neutral Atoms",
@@ -174,7 +174,7 @@
     },
     "root-access": {
       "market": "international",
-      "checkedAt": "2026-11-28T15:38:44.875408+00:00",
+      "checkedAt": "2026-11-29T15:40:00.089386+00:00",
       "jobs": [
         {
           "title": "Simulation and Software Engineer",
