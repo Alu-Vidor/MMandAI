@@ -2,37 +2,37 @@
   "sources": {
     "hh-ml": {
       "market": "ru",
-      "checkedAt": "2026-11-29T15:40:00.009898+00:00",
+      "checkedAt": "2026-11-30T19:25:40.408033+00:00",
       "jobs": [
         {
-          "title": "Senior ML Engineer",
-          "organization": "Альфа-Селлер Технологии",
+          "title": "ML Engineer (AI-решения)",
+          "organization": "SberTech",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139169309",
+          "url": "https://hh.ru/vacancy/139992964",
           "field": "ml",
-          "published": "2026-11-29T11:35:46.296000+00:00"
+          "published": "2026-11-30T14:35:40.188000+00:00"
         },
         {
-          "title": "DS\\ML Инженер",
-          "organization": "РНПК",
+          "title": "Data Scientist / ML Engineer",
+          "organization": "Аптечная сеть Ваша №1 х Таблетка.ру",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139671287",
+          "url": "https://hh.ru/vacancy/121370571",
           "field": "ml",
-          "published": "2026-11-29T07:30:26.604000+00:00"
+          "published": "2026-11-30T13:36:19.801000+00:00"
         },
         {
-          "title": "ML-инженер / AI Research Engineer (анализ музыки и генерация видео)",
-          "organization": "Боронд, Группа компаний",
+          "title": "Ведущий ML-инженер",
+          "organization": "А7-ТЕХНОЛОГИИ",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139541536",
+          "url": "https://hh.ru/vacancy/139988923",
           "field": "ml",
-          "published": "2026-11-28T13:06:53.551000+00:00"
+          "published": "2026-11-30T13:22:32.107000+00:00"
         }
       ]
     },
     "hh-model": {
       "market": "ru",
-      "checkedAt": "2026-11-29T15:39:59.971915+00:00",
+      "checkedAt": "2026-11-30T19:25:40.383925+00:00",
       "jobs": [
         {
           "title": "Учитель / Преподаватель программирования, математического моделирования и IT, колледж",
@@ -62,67 +62,67 @@
     },
     "hh-data": {
       "market": "ru",
-      "checkedAt": "2026-11-29T15:40:00.011105+00:00",
+      "checkedAt": "2026-11-30T19:25:40.410577+00:00",
       "jobs": [
         {
-          "title": "Аналитик данных (прогнозирование цепей поставок)",
-          "organization": "Компания «СПОРТМАСТЕР», Управление бизнесами",
+          "title": "Аналитик данных (Внутренний контроль)",
+          "organization": "RWB (Wildberries & Russ)",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/138567315",
+          "url": "https://hh.ru/vacancy/139109094",
           "field": "data",
-          "published": "2026-11-29T12:56:22.721000+00:00"
+          "published": "2026-11-30T16:13:35.209000+00:00"
         },
         {
-          "title": "Аналитик данных (e-commerce / маркетплейсы)",
-          "organization": "Созвездие Красоты - Smart Buy",
+          "title": "Junior Data Analyst / Младший аналитик данных (Отдел Медиазакупок)",
+          "organization": "СберМаркетинг",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139699863",
+          "url": "https://hh.ru/vacancy/139994529",
           "field": "data",
-          "published": "2026-11-29T12:06:41.541000+00:00"
+          "published": "2026-11-30T15:54:07.698000+00:00"
         },
         {
-          "title": "GenAI LLM инженер / Аналитик данных middle / RAG + Python + SQL / Инженер данных",
-          "organization": "Мейджерпак Рус",
+          "title": "Аналитик данных / Risk Data Scientist (Кредитный риск)",
+          "organization": "ВТБ Факторинг",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139169792",
+          "url": "https://hh.ru/vacancy/139442884",
           "field": "data",
-          "published": "2026-11-29T11:43:43.663000+00:00"
+          "published": "2026-11-30T15:04:43.956000+00:00"
         }
       ]
     },
     "hh-education": {
       "market": "ru",
-      "checkedAt": "2026-11-29T15:39:59.991811+00:00",
+      "checkedAt": "2026-11-30T19:25:40.409273+00:00",
       "jobs": [
         {
-          "title": "Учитель математики",
-          "organization": "МБОУ Средняя общеобразовательная школа 12",
-          "location": "Бийск",
-          "url": "https://hh.ru/vacancy/134878940",
+          "title": "Преподаватель олимпиадной математики и физики в онлайн-школу",
+          "organization": "Школа Олмат",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139432954",
           "field": "education",
-          "published": "2026-11-29T14:01:33.586000+00:00"
+          "published": "2026-11-30T18:17:16.523000+00:00"
         },
         {
-          "title": "Учитель математики",
-          "organization": "ГБОУ школа №707 Невского района Санкт-Петербурга",
-          "location": "Санкт-Петербург",
-          "url": "https://hh.ru/vacancy/139954917",
+          "title": "Учитель математики 2-6 классы",
+          "organization": "НРОО ИЦСИД УМКА",
+          "location": "Нижний Новгород",
+          "url": "https://hh.ru/vacancy/139996193",
           "field": "education",
-          "published": "2026-11-29T14:00:25.432000+00:00"
+          "published": "2026-11-30T18:13:41.459000+00:00"
         },
         {
-          "title": "Учитель математики",
-          "organization": "Эпиграф, Школа, НОУ",
-          "location": "Санкт-Петербург",
-          "url": "https://hh.ru/vacancy/139164088",
+          "title": "Учитель математики в онлайн-школу",
+          "organization": "Лицей-Гуру",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139631441",
           "field": "education",
-          "published": "2026-11-29T13:00:51.566000+00:00"
+          "published": "2026-11-30T17:36:45.505000+00:00"
         }
       ]
     },
     "physicsx": {
       "market": "international",
-      "checkedAt": "2026-11-29T15:40:00.246949+00:00",
+      "checkedAt": "2026-11-30T19:25:40.524100+00:00",
       "jobs": [
         {
           "title": "Senior Research Machine Learning Engineer",
@@ -152,7 +152,7 @@
     },
     "constructorknowledgelabs": {
       "market": "international",
-      "checkedAt": "2026-11-29T15:40:00.241565+00:00",
+      "checkedAt": "2026-11-30T19:25:40.523127+00:00",
       "jobs": [
         {
           "title": "Quantum Physicist — Simulation and Neutral Atoms",
@@ -174,7 +174,7 @@
     },
     "root-access": {
       "market": "international",
-      "checkedAt": "2026-11-29T15:40:00.089386+00:00",
+      "checkedAt": "2026-11-30T19:25:40.470967+00:00",
       "jobs": [
         {
           "title": "Simulation and Software Engineer",
