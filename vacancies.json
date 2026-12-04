@@ -2,38 +2,54 @@
   "sources": {
     "hh-ml": {
       "market": "ru",
-      "checkedAt": "2026-12-03T07:41:03.512695+00:00",
+      "checkedAt": "2026-12-04T14:58:30.360602+00:00",
       "jobs": [
         {
-          "title": "ML-инженер (Online RL) / Post-Training LLM",
-          "organization": "Сбер. IT",
+          "title": "ML-инженер / AI Research Engineer (анализ музыки и генерация видео)",
+          "organization": "Боронд, Группа компаний",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140094847",
+          "url": "https://hh.ru/vacancy/139541536",
           "field": "ml",
-          "published": "2026-12-02T19:14:50.505000+00:00"
+          "published": "2026-12-04T13:06:53.551000+00:00"
         },
         {
-          "title": "ML-инженер",
-          "organization": "Глобус, Сеть гипермаркетов",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/140092985",
+          "title": "Универсальный ML-инженер (Data Engineer + ML Engineer)",
+          "organization": "УК Сититель",
+          "location": "Санкт-Петербург",
+          "url": "https://hh.ru/vacancy/140159373",
           "field": "ml",
-          "published": "2026-12-02T16:19:02.676000+00:00"
+          "published": "2026-12-04T12:59:00.244000+00:00"
         },
         {
-          "title": "ML-инженер",
-          "organization": "Пятёрочка. Диджитал",
+          "title": "Middle+ ML-инженер в Pricing",
+          "organization": "UZUM TECHNOLOGIES. IT",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140090915",
+          "url": "https://hh.ru/vacancy/140151338",
           "field": "ml",
-          "published": "2026-12-02T14:28:46.718000+00:00"
+          "published": "2026-12-04T09:48:20.582000+00:00"
         }
       ]
     },
     "hh-model": {
       "market": "ru",
-      "checkedAt": "2026-12-03T07:41:04.007778+00:00",
+      "checkedAt": "2026-12-04T14:58:30.272904+00:00",
       "jobs": [
+        {
+          "title": "Главный специалист отдела математического моделирования",
+          "organization": "Газпром, Главное Управление Охраны",
+          "location": "Санкт-Петербург",
+          "url": "https://hh.ru/vacancy/139461316",
+          "field": "model",
+          "published": "2026-12-04T10:48:51.373000+00:00"
+        },
+        {
+          "title": "Ведущий инженер-химик (математическое моделирование)",
+          "organization": "Титан, Группа компаний",
+          "location": "Омск",
+          "url": "https://hh.ru/vacancy/139640845",
+          "field": "model",
+          "published": "2026-12-04T07:43:46.144000+00:00"
+        },
         {
           "title": "Специалист по статистическому анализу и математическому моделированию",
           "organization": "Mediascope",
@@ -41,88 +57,72 @@
           "url": "https://hh.ru/vacancy/137152828",
           "field": "model",
           "published": "2026-12-02T07:27:41.645000+00:00"
-        },
-        {
-          "title": "Учитель / Преподаватель программирования, математического моделирования и IT, колледж",
-          "organization": "АНПОО Институт Развития Бизнеса и Стратегий",
-          "location": "Саратов",
-          "url": "https://hh.ru/vacancy/139886150",
-          "field": "model",
-          "published": "2026-11-26T11:42:53.733000+00:00"
-        },
-        {
-          "title": "Инженер-программист (математическое моделирование)",
-          "organization": "ФГУП Центральный научно-исследовательский институт химии и механики",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/133465940",
-          "field": "model",
-          "published": "2026-11-21T10:55:46.508000+00:00"
         }
       ]
     },
     "hh-data": {
       "market": "ru",
-      "checkedAt": "2026-12-03T07:41:03.458098+00:00",
+      "checkedAt": "2026-12-04T14:58:30.293993+00:00",
       "jobs": [
         {
-          "title": "Ведущий аналитик данных/Аналитик данных",
-          "organization": "Сеть фитнес-клубов Spirit",
+          "title": "Аналитик данных",
+          "organization": "Лоция",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140105531",
+          "url": "https://hh.ru/vacancy/139630279",
           "field": "data",
-          "published": "2026-12-03T06:34:56.171000+00:00"
+          "published": "2026-12-04T14:27:29.995000+00:00"
         },
         {
-          "title": "Cпециалист в отдел аналитики данных",
-          "organization": "Интрайс",
-          "location": "Томск",
-          "url": "https://hh.ru/vacancy/140101081",
+          "title": "Ведущий аналитик данных",
+          "organization": "СИНЕРГИЯ",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139442198",
           "field": "data",
-          "published": "2026-12-03T05:03:59.760000+00:00"
+          "published": "2026-12-04T13:38:30.336000+00:00"
         },
         {
-          "title": "Аналитик данных в сфере логистики",
-          "organization": "Альфа-Банк",
+          "title": "Руководитель направления / Аналитик данных",
+          "organization": "АО \"Мосэнергосбыт\" (Энергосбыт, ЕИРЦ, НЭСК)",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139117839",
+          "url": "https://hh.ru/vacancy/139854940",
           "field": "data",
-          "published": "2026-12-03T01:52:22.285000+00:00"
+          "published": "2026-12-04T13:06:26.556000+00:00"
         }
       ]
     },
     "hh-education": {
       "market": "ru",
-      "checkedAt": "2026-12-03T07:41:03.470814+00:00",
+      "checkedAt": "2026-12-04T14:58:30.389580+00:00",
       "jobs": [
         {
-          "title": "Старший преподаватель. Кафедра математики и анализа данных",
-          "organization": "Финансовый университет при Правительстве РФ",
+          "title": "Преподаватель СПО (Математика)",
+          "organization": "АкадемСити",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/125245879",
+          "url": "https://hh.ru/vacancy/140163002",
           "field": "education",
-          "published": "2026-12-03T07:09:28.606000+00:00"
+          "published": "2026-12-04T14:06:12.919000+00:00"
+        },
+        {
+          "title": "Преподаватель физики и математики в частной школе",
+          "organization": "Хоклив Клуб",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139764031",
+          "field": "education",
+          "published": "2026-12-04T13:47:09.023000+00:00"
         },
         {
           "title": "Учитель математики",
-          "organization": "МБОУ СШ № 3",
-          "location": "Смоленск",
-          "url": "https://hh.ru/vacancy/139122813",
+          "organization": "Служба занятости населения города Москвы",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/130454784",
           "field": "education",
-          "published": "2026-12-03T06:37:53.637000+00:00"
-        },
-        {
-          "title": "Учитель математики и информатики",
-          "organization": "МБОУ Первомайская СОШ Омского Муниципального района Омской области",
-          "location": "Омск",
-          "url": "https://hh.ru/vacancy/131726392",
-          "field": "education",
-          "published": "2026-12-03T06:33:40.483000+00:00"
+          "published": "2026-12-04T13:15:19.245000+00:00"
         }
       ]
     },
     "physicsx": {
       "market": "international",
-      "checkedAt": "2026-12-03T07:41:03.572697+00:00",
+      "checkedAt": "2026-12-04T14:58:30.397891+00:00",
       "jobs": [
         {
           "title": "Senior Simulation Engineer - Electrochemistry and Coatings",
@@ -152,7 +152,7 @@
     },
     "constructorknowledgelabs": {
       "market": "international",
-      "checkedAt": "2026-12-03T07:41:03.579114+00:00",
+      "checkedAt": "2026-12-04T14:58:30.398718+00:00",
       "jobs": [
         {
           "title": "Quantum Physicist — Simulation and Neutral Atoms",
@@ -174,16 +174,8 @@
     },
     "root-access": {
       "market": "international",
-      "checkedAt": "2026-12-03T07:41:03.552240+00:00",
+      "checkedAt": "2026-12-04T14:58:30.407700+00:00",
       "jobs": [
-        {
-          "title": "Simulation and Software Engineer",
-          "organization": "Root Access",
-          "location": "New York City",
-          "url": "https://jobs.ashbyhq.com/root-access/a35e2e4e-1a13-48c7-8dd2-d4d80e5a722d",
-          "field": "model",
-          "published": "2026-10-12T23:07:20.860000+00:00"
-        },
         {
           "title": "Machine Learning Engineer (Physics-based)",
           "organization": "Root Access",
