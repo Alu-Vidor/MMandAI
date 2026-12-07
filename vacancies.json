@@ -2,37 +2,37 @@
   "sources": {
     "hh-ml": {
       "market": "ru",
-      "checkedAt": "2026-12-06T15:45:35.102892+00:00",
+      "checkedAt": "2026-12-07T19:50:18.508075+00:00",
       "jobs": [
         {
-          "title": "Старший разработчик CV/ML (Computer Vision Engineer)",
-          "organization": "НПО ПКРВ-Иннополис",
+          "title": "ML-инженер",
+          "organization": "Алео-Альянс",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140125053",
+          "url": "https://hh.ru/vacancy/140236403",
           "field": "ml",
-          "published": "2026-12-06T13:04:57.879000+00:00"
+          "published": "2026-12-07T17:17:37.112000+00:00"
         },
         {
-          "title": "AI / ML Engineer (Инженер по автоматизации и аналитике)",
-          "organization": "ФинДозор",
+          "title": "ML-инженер / AI Research Engineer (анализ музыки и генерация видео)",
+          "organization": "Боронд, Группа компаний",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140115658",
+          "url": "https://hh.ru/vacancy/139541536",
           "field": "ml",
-          "published": "2026-12-06T09:41:16.726000+00:00"
+          "published": "2026-12-07T13:06:53.551000+00:00"
         },
         {
-          "title": "DS\\ML Инженер",
-          "organization": "РНПК",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/139671287",
+          "title": "ML-инженер (LLM / NLP)",
+          "organization": "Your CodeReview",
+          "location": "Ижевск",
+          "url": "https://hh.ru/vacancy/140218759",
           "field": "ml",
-          "published": "2026-12-05T07:30:26.604000+00:00"
+          "published": "2026-12-07T11:43:10.923000+00:00"
         }
       ]
     },
     "hh-model": {
       "market": "ru",
-      "checkedAt": "2026-12-06T15:45:35.043322+00:00",
+      "checkedAt": "2026-12-07T19:50:18.507365+00:00",
       "jobs": [
         {
           "title": "Главный специалист отдела математического моделирования",
@@ -40,7 +40,15 @@
           "location": "Санкт-Петербург",
           "url": "https://hh.ru/vacancy/139461316",
           "field": "model",
-          "published": "2026-12-04T10:48:51.373000+00:00"
+          "published": "2026-12-07T07:31:00.220000+00:00"
+        },
+        {
+          "title": "Senior разработчик ARDUPILOT (автопилот и математическое моделирование)",
+          "organization": "Финко",
+          "location": "Ижевск",
+          "url": "https://hh.ru/vacancy/139242245",
+          "field": "model",
+          "published": "2026-12-07T04:08:24.662000+00:00"
         },
         {
           "title": "Ведущий инженер-химик (математическое моделирование)",
@@ -49,44 +57,36 @@
           "url": "https://hh.ru/vacancy/139640845",
           "field": "model",
           "published": "2026-12-04T07:43:46.144000+00:00"
-        },
-        {
-          "title": "Специалист по статистическому анализу и математическому моделированию",
-          "organization": "Mediascope",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/137152828",
-          "field": "model",
-          "published": "2026-12-02T07:27:41.645000+00:00"
         }
       ]
     },
     "hh-data": {
       "market": "ru",
-      "checkedAt": "2026-12-06T15:45:35.133710+00:00",
+      "checkedAt": "2026-12-07T19:50:18.508971+00:00",
       "jobs": [
         {
-          "title": "Аналитик данных",
-          "organization": "ROSSKO",
+          "title": "Аналитик данных (Департамент Коммерции)",
+          "organization": "RWB (Wildberries & Russ)",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139441388",
+          "url": "https://hh.ru/vacancy/140236166",
           "field": "data",
-          "published": "2026-12-06T14:12:57.486000+00:00"
+          "published": "2026-12-07T16:50:14.547000+00:00"
         },
         {
           "title": "Аналитик данных",
-          "organization": "ОХОТА",
-          "location": "Кострома",
-          "url": "https://hh.ru/vacancy/140123868",
+          "organization": "ПроКонтекст",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/140235629",
           "field": "data",
-          "published": "2026-12-06T12:37:34.551000+00:00"
+          "published": "2026-12-07T16:02:27.938000+00:00"
         },
         {
-          "title": "Аналитик данных (Аналитик DWH)",
-          "organization": "Цифровой аудит",
+          "title": "Младший аналитик данных",
+          "organization": "ПроКонтекст",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139621979",
+          "url": "https://hh.ru/vacancy/140235522",
           "field": "data",
-          "published": "2026-12-06T12:26:38.399000+00:00"
+          "published": "2026-12-07T15:59:18.757000+00:00"
         }
       ]
     },
@@ -122,8 +122,16 @@
     },
     "physicsx": {
       "market": "international",
-      "checkedAt": "2026-12-06T15:45:35.127613+00:00",
+      "checkedAt": "2026-12-07T19:50:18.427123+00:00",
       "jobs": [
+        {
+          "title": "Machine Learning Engineer",
+          "organization": "PhysicsX",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4644840101",
+          "field": "ml",
+          "published": null
+        },
         {
           "title": "Senior Simulation Engineer - Electrochemistry and Coatings",
           "organization": "PhysicsX",
@@ -139,20 +147,12 @@
           "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4789202101",
           "field": "ml",
           "published": null
-        },
-        {
-          "title": "Senior/Principal Machine Learning Engineer (Aerospace Manufacturing)",
-          "organization": "PhysicsX",
-          "location": "New York, United States",
-          "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5026120101",
-          "field": "ml",
-          "published": null
         }
       ]
     },
     "constructorknowledgelabs": {
       "market": "international",
-      "checkedAt": "2026-12-06T15:45:35.164570+00:00",
+      "checkedAt": "2026-12-07T19:50:18.462313+00:00",
       "jobs": [
         {
           "title": "Data Analyst",
@@ -182,7 +182,7 @@
     },
     "root-access": {
       "market": "international",
-      "checkedAt": "2026-12-06T15:45:35.153137+00:00",
+      "checkedAt": "2026-12-07T19:50:18.565913+00:00",
       "jobs": [
         {
           "title": "Machine Learning Engineer (Physics-based)",
