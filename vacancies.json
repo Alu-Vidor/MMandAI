@@ -2,38 +2,46 @@
   "sources": {
     "hh-ml": {
       "market": "ru",
-      "checkedAt": "2026-12-10T22:58:58.945780+00:00",
+      "checkedAt": "2026-12-11T21:17:32.286099+00:00",
       "jobs": [
         {
-          "title": "ML-инженер платформы данных (Senior, IC)",
-          "organization": "Сбер. Data Science",
+          "title": "Senior Data Scientist (AdTech) / ML Engineer — Programmatic & Performance",
+          "organization": "Hyper AdTech",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140360979",
+          "url": "https://hh.ru/vacancy/140409437",
           "field": "ml",
-          "published": "2026-12-10T22:13:25.448000+00:00"
+          "published": "2026-12-11T14:43:10.618000+00:00"
         },
         {
           "title": "ML-инженер",
-          "organization": "Алео-Альянс",
+          "organization": "Агротехнические Системы",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140236403",
+          "url": "https://hh.ru/vacancy/140404058",
           "field": "ml",
-          "published": "2026-12-10T17:17:37.112000+00:00"
+          "published": "2026-12-11T13:22:22.727000+00:00"
         },
         {
-          "title": "ML-инженер / AI Research Engineer (анализ музыки и генерация видео)",
-          "organization": "Боронд, Группа компаний",
+          "title": "Программист по компьютерному зрению (CV / ML Engineer)",
+          "organization": "Битроботикс",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139541536",
+          "url": "https://hh.ru/vacancy/140400951",
           "field": "ml",
-          "published": "2026-12-10T13:06:53.551000+00:00"
+          "published": "2026-12-11T12:50:43.793000+00:00"
         }
       ]
     },
     "hh-model": {
       "market": "ru",
-      "checkedAt": "2026-12-10T22:58:58.908397+00:00",
+      "checkedAt": "2026-12-11T21:17:32.332288+00:00",
       "jobs": [
+        {
+          "title": "Главный специалист отдела математического моделирования",
+          "organization": "Газпром, Главное Управление Охраны",
+          "location": "Санкт-Петербург",
+          "url": "https://hh.ru/vacancy/139461316",
+          "field": "model",
+          "published": "2026-12-11T07:52:40.600000+00:00"
+        },
         {
           "title": "Инженер по математическому моделированию и симуляциям (Инженер CAE, CAD SYSTEM)",
           "organization": "IKON TYRES",
@@ -49,80 +57,64 @@
           "url": "https://hh.ru/vacancy/140317817",
           "field": "model",
           "published": "2026-12-09T13:56:53.512000+00:00"
-        },
-        {
-          "title": "Главный специалист отдела математического моделирования",
-          "organization": "Газпром, Главное Управление Охраны",
-          "location": "Санкт-Петербург",
-          "url": "https://hh.ru/vacancy/139461316",
-          "field": "model",
-          "published": "2026-12-07T07:31:00.220000+00:00"
         }
       ]
     },
     "hh-data": {
       "market": "ru",
-      "checkedAt": "2026-12-10T22:58:58.931816+00:00",
+      "checkedAt": "2026-12-11T21:17:30.155303+00:00",
       "jobs": [
         {
-          "title": "Главный аналитик данных",
-          "organization": "МАГНИТ, Розничная сеть. IT",
+          "title": "Data Analyst / Аналитик данных",
+          "organization": "Центр экологической безопасности гражданской авиации",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/138530487",
+          "url": "https://hh.ru/vacancy/140411116",
           "field": "data",
-          "published": "2026-12-10T15:56:37.320000+00:00"
+          "published": "2026-12-11T16:02:48.138000+00:00"
         },
         {
-          "title": "Аналитик данных направления закупок и снабжения (Турция)",
-          "organization": "Marvus Advisory",
+          "title": "Ассистент аналитика данных",
+          "organization": "Текс-Мод",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/138160838",
+          "url": "https://hh.ru/vacancy/140410585",
           "field": "data",
-          "published": "2026-12-10T14:15:44.976000+00:00"
-        },
-        {
-          "title": "Ведущий аналитик данных",
-          "organization": "СИНЕРГИЯ",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/139442198",
-          "field": "data",
-          "published": "2026-12-10T13:38:30.336000+00:00"
+          "published": "2026-12-11T15:09:31.078000+00:00"
         }
       ]
     },
     "hh-education": {
       "market": "ru",
-      "checkedAt": "2026-12-10T22:58:58.986684+00:00",
+      "checkedAt": "2026-12-11T21:17:30.136401+00:00",
       "jobs": [
         {
-          "title": "Преподаватель по школьной математике",
-          "organization": "Cheesecake",
-          "location": "Нижний Новгород",
-          "url": "https://hh.ru/vacancy/140360528",
+          "title": "Преподаватель/репетитор по математике в онлайн-школу (1-11 классы)",
+          "organization": "Тезикова Маргарита Юрьевна",
+          "location": "Тбилиси",
+          "url": "https://hh.ru/vacancy/140411772",
           "field": "education",
-          "published": "2026-12-10T20:57:56.087000+00:00"
-        },
-        {
-          "title": "Преподаватель по математике",
-          "organization": "Образовательный центр Юниум (ООО Звезда Сила и Честь)",
-          "location": "Донецк",
-          "url": "https://hh.ru/vacancy/139950215",
-          "field": "education",
-          "published": "2026-12-10T19:51:13.515000+00:00"
+          "published": "2026-12-11T17:33:29.459000+00:00"
         },
         {
           "title": "Учитель математики",
-          "organization": "ГБОУ СОШ № 633 Калининского района Санкт-Петербурга",
+          "organization": "ГБОУ Средняя школа №195 Красногвардейского района Санкт-Петербурга",
           "location": "Санкт-Петербург",
-          "url": "https://hh.ru/vacancy/139806741",
+          "url": "https://hh.ru/vacancy/139495540",
           "field": "education",
-          "published": "2026-12-10T17:56:42.728000+00:00"
+          "published": "2026-12-11T16:28:56.959000+00:00"
+        },
+        {
+          "title": "Учитель математики",
+          "organization": "Автономная некоммерческая общеобразовательная организация Областной Технолицей им. В. И. Долгих",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139707648",
+          "field": "education",
+          "published": "2026-12-11T16:24:55.599000+00:00"
         }
       ]
     },
     "physicsx": {
       "market": "international",
-      "checkedAt": "2026-12-10T22:58:59.067229+00:00",
+      "checkedAt": "2026-12-11T21:17:30.219074+00:00",
       "jobs": [
         {
           "title": "Machine Learning Engineer",
@@ -152,7 +144,7 @@
     },
     "constructorknowledgelabs": {
       "market": "international",
-      "checkedAt": "2026-12-10T22:58:59.063792+00:00",
+      "checkedAt": "2026-12-11T21:17:30.225596+00:00",
       "jobs": [
         {
           "title": "Data Analyst",
@@ -182,7 +174,7 @@
     },
     "root-access": {
       "market": "international",
-      "checkedAt": "2026-12-10T22:58:59.032011+00:00",
+      "checkedAt": "2026-12-11T21:17:30.281836+00:00",
       "jobs": [
         {
           "title": "Machine Learning Engineer (Physics-based)",
