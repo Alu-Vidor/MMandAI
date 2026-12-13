@@ -2,8 +2,24 @@
   "sources": {
     "hh-ml": {
       "market": "ru",
-      "checkedAt": "2026-12-12T22:23:03.412144+00:00",
+      "checkedAt": "2026-12-13T21:51:29.801293+00:00",
       "jobs": [
+        {
+          "title": "ML-инженер",
+          "organization": "Алео-Альянс",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/140236403",
+          "field": "ml",
+          "published": "2026-12-13T17:17:37.112000+00:00"
+        },
+        {
+          "title": "ML-инженер / AI Research Engineer (анализ музыки и генерация видео)",
+          "organization": "Боронд, Группа компаний",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139541536",
+          "field": "ml",
+          "published": "2026-12-13T13:06:53.551000+00:00"
+        },
         {
           "title": "Lead ML-Engineer (FaO)",
           "organization": "S7 Group",
@@ -11,28 +27,12 @@
           "url": "https://hh.ru/vacancy/139443201",
           "field": "ml",
           "published": "2026-12-12T15:19:12.932000+00:00"
-        },
-        {
-          "title": "Старший разработчик CV/ML (Computer Vision Engineer)",
-          "organization": "НПО ПКРВ-Иннополис",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/140125053",
-          "field": "ml",
-          "published": "2026-12-12T13:04:57.879000+00:00"
-        },
-        {
-          "title": "AI / ML Engineer (Инженер по автоматизации и аналитике)",
-          "organization": "ФинДозор",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/140115658",
-          "field": "ml",
-          "published": "2026-12-12T09:41:16.726000+00:00"
         }
       ]
     },
     "hh-model": {
       "market": "ru",
-      "checkedAt": "2026-12-12T22:23:03.368746+00:00",
+      "checkedAt": "2026-12-13T21:51:29.771609+00:00",
       "jobs": [
         {
           "title": "Главный специалист отдела математического моделирования",
@@ -62,76 +62,68 @@
     },
     "hh-data": {
       "market": "ru",
-      "checkedAt": "2026-12-12T22:23:03.397487+00:00",
+      "checkedAt": "2026-12-13T21:51:29.825861+00:00",
       "jobs": [
         {
+          "title": "Ведущий аналитик данных",
+          "organization": "СИНЕРГИЯ",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139442198",
+          "field": "data",
+          "published": "2026-12-13T13:38:30.336000+00:00"
+        },
+        {
           "title": "Аналитик данных",
-          "organization": "ОХОТА",
-          "location": "Кострома",
-          "url": "https://hh.ru/vacancy/140123868",
+          "organization": "Компания Ю-Терм (ООО Ю-Терм Регионы)",
+          "location": "Екатеринбург",
+          "url": "https://hh.ru/vacancy/140014516",
           "field": "data",
-          "published": "2026-12-12T12:37:34.551000+00:00"
+          "published": "2026-12-13T08:29:43.687000+00:00"
         },
         {
-          "title": "Аналитик данных (Аналитик DWH)",
-          "organization": "Цифровой аудит",
+          "title": "Аналитик данных (Салют для Бизнеса)",
+          "organization": "Салют для бизнеса",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139621979",
+          "url": "https://hh.ru/vacancy/140013048",
           "field": "data",
-          "published": "2026-12-12T12:26:38.399000+00:00"
-        },
-        {
-          "title": "Аналитик данных (Data Quality Engineer)",
-          "organization": "ROSSKO",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/139985206",
-          "field": "data",
-          "published": "2026-12-12T12:04:30.990000+00:00"
+          "published": "2026-12-13T08:13:32.414000+00:00"
         }
       ]
     },
     "hh-education": {
       "market": "ru",
-      "checkedAt": "2026-12-12T22:23:03.367999+00:00",
+      "checkedAt": "2026-12-13T21:51:29.777981+00:00",
       "jobs": [
         {
-          "title": "Учитель математики",
-          "organization": "Султыгова Алина Маратовна",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/140419522",
+          "title": "Преподаватель по школьной математике",
+          "organization": "Cheesecake",
+          "location": "Нижний Новгород",
+          "url": "https://hh.ru/vacancy/140360528",
           "field": "education",
-          "published": "2026-12-12T19:53:05.358000+00:00"
+          "published": "2026-12-13T20:57:56.087000+00:00"
         },
         {
           "title": "Преподаватель по математике",
-          "organization": "Крайнова Марина Александровна",
-          "location": "Нижний Новгород",
-          "url": "https://hh.ru/vacancy/140419473",
+          "organization": "Образовательный центр Юниум (ООО Звезда Сила и Честь)",
+          "location": "Донецк",
+          "url": "https://hh.ru/vacancy/139950215",
           "field": "education",
-          "published": "2026-12-12T19:16:35.361000+00:00"
+          "published": "2026-12-13T19:51:13.515000+00:00"
         },
         {
-          "title": "Учитель математики в онлайн-школу",
-          "organization": "Лицей-Гуру",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/139631441",
+          "title": "Преподаватель по математике в онлайн-школу",
+          "organization": "Онлайн-школа Brainger",
+          "location": "Ростов-на-Дону",
+          "url": "https://hh.ru/vacancy/140425867",
           "field": "education",
-          "published": "2026-12-12T17:36:45.505000+00:00"
+          "published": "2026-12-13T18:56:15.457000+00:00"
         }
       ]
     },
     "physicsx": {
       "market": "international",
-      "checkedAt": "2026-12-12T22:23:03.531437+00:00",
+      "checkedAt": "2026-12-13T21:51:29.939554+00:00",
       "jobs": [
-        {
-          "title": "Machine Learning Engineer",
-          "organization": "PhysicsX",
-          "location": "London, United Kingdom",
-          "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4644840101",
-          "field": "ml",
-          "published": null
-        },
         {
           "title": "Senior Simulation Engineer - Electrochemistry and Coatings",
           "organization": "PhysicsX",
@@ -147,12 +139,20 @@
           "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4789202101",
           "field": "ml",
           "published": null
+        },
+        {
+          "title": "Senior/Principal Machine Learning Engineer (Aerospace Manufacturing)",
+          "organization": "PhysicsX",
+          "location": "New York, United States",
+          "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5026120101",
+          "field": "ml",
+          "published": null
         }
       ]
     },
     "constructorknowledgelabs": {
       "market": "international",
-      "checkedAt": "2026-12-12T22:23:03.530906+00:00",
+      "checkedAt": "2026-12-13T21:51:29.939997+00:00",
       "jobs": [
         {
           "title": "Data Analyst",
@@ -182,7 +182,7 @@
     },
     "root-access": {
       "market": "international",
-      "checkedAt": "2026-12-12T22:23:03.543287+00:00",
+      "checkedAt": "2026-12-13T21:51:29.848285+00:00",
       "jobs": [
         {
           "title": "Machine Learning Engineer (Physics-based)",
