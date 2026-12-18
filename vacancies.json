@@ -2,37 +2,37 @@
   "sources": {
     "hh-ml": {
       "market": "ru",
-      "checkedAt": "2026-12-17T13:20:09.311125+00:00",
+      "checkedAt": "2026-12-18T12:56:13.074375+00:00",
       "jobs": [
         {
-          "title": "Data Scientist/ML Engineer, направление CV",
-          "organization": "X5, Управляющая компания",
+          "title": "ML-инженер",
+          "organization": "ЦЕМРОС",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140620596",
+          "url": "https://hh.ru/vacancy/137732996",
           "field": "ml",
-          "published": "2026-12-17T12:35:49.157000+00:00"
+          "published": "2026-12-18T12:28:59.552000+00:00"
         },
         {
-          "title": "ML - engineer",
-          "organization": "Future Crew",
+          "title": "AI / ML Engineer (Инженер по автоматизации и аналитике)",
+          "organization": "ФинДозор",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140606323",
+          "url": "https://hh.ru/vacancy/140115658",
           "field": "ml",
-          "published": "2026-12-17T08:53:25.805000+00:00"
+          "published": "2026-12-18T09:41:16.726000+00:00"
         },
         {
-          "title": "ML Engineer",
+          "title": "Senior ML-инженер",
           "organization": "Сбер. IT",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140604030",
+          "url": "https://hh.ru/vacancy/140686262",
           "field": "ml",
-          "published": "2026-12-17T08:24:00.302000+00:00"
+          "published": "2026-12-18T08:02:40.413000+00:00"
         }
       ]
     },
     "hh-model": {
       "market": "ru",
-      "checkedAt": "2026-12-17T13:20:09.313406+00:00",
+      "checkedAt": "2026-12-18T12:56:13.037887+00:00",
       "jobs": [
         {
           "title": "Инженер программист-алгоритмист(Математическое моделирование,С++,Python,Linux,Matlab)",
@@ -62,67 +62,67 @@
     },
     "hh-data": {
       "market": "ru",
-      "checkedAt": "2026-12-17T13:20:09.269857+00:00",
+      "checkedAt": "2026-12-18T12:56:13.040693+00:00",
       "jobs": [
         {
           "title": "Аналитик данных",
-          "organization": "ТЕХНОНИКОЛЬ",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/140620452",
+          "organization": "ОХОТА",
+          "location": "Кострома",
+          "url": "https://hh.ru/vacancy/140123868",
           "field": "data",
-          "published": "2026-12-17T12:32:04.119000+00:00"
+          "published": "2026-12-18T12:37:34.551000+00:00"
         },
         {
-          "title": "Аналитик данных (e-commerce / маркетплейсы)",
-          "organization": "Созвездие Красоты - Smart Buy",
+          "title": "Ведущий аналитик данных/Аналитик данных",
+          "organization": "Сеть фитнес-клубов Spirit",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139699863",
+          "url": "https://hh.ru/vacancy/140221114",
           "field": "data",
-          "published": "2026-12-17T12:06:41.541000+00:00"
+          "published": "2026-12-18T11:31:08.131000+00:00"
         },
         {
-          "title": "GenAI LLM инженер / Аналитик данных middle / RAG + Python + SQL / Инженер данных",
-          "organization": "Мейджерпак Рус",
+          "title": "Аналитик данных (ученик)",
+          "organization": "Aston",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139169792",
+          "url": "https://hh.ru/vacancy/140693370",
           "field": "data",
-          "published": "2026-12-17T11:43:49.726000+00:00"
+          "published": "2026-12-18T09:51:21.700000+00:00"
         }
       ]
     },
     "hh-education": {
       "market": "ru",
-      "checkedAt": "2026-12-17T13:20:09.319909+00:00",
+      "checkedAt": "2026-12-18T12:56:13.072641+00:00",
       "jobs": [
         {
-          "title": "Учитель математики",
-          "organization": "МБОУ СОШ № 3 г.Челябинска",
-          "location": "Челябинск",
-          "url": "https://hh.ru/vacancy/140621815",
-          "field": "education",
-          "published": "2026-12-17T12:48:29.211000+00:00"
-        },
-        {
-          "title": "Преподаватель математики (ЕГЭ) в образовательный проект",
-          "organization": "Карелина Евгения Максимовна",
+          "title": "Учитель математики в гимназию (м. Дмитровская)",
+          "organization": "СОШ Академическая Гимназия",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140086174",
+          "url": "https://hh.ru/vacancy/137371970",
           "field": "education",
-          "published": "2026-12-17T12:43:57.214000+00:00"
+          "published": "2026-12-18T12:24:16.619000+00:00"
+        },
+        {
+          "title": "Преподаватель (ИТ и математика)",
+          "organization": "АНО ДО Московская школа программистов",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139986124",
+          "field": "education",
+          "published": "2026-12-18T12:21:57.478000+00:00"
         },
         {
           "title": "Учитель математики",
-          "organization": "МАОУ Муниципального Образования город Краснодар Средняя Общеобразовательная Школа №106",
-          "location": "Краснодар",
-          "url": "https://hh.ru/vacancy/140621147",
+          "organization": "ГБОУ СОШ № 317",
+          "location": "Санкт-Петербург",
+          "url": "https://hh.ru/vacancy/140706134",
           "field": "education",
-          "published": "2026-12-17T12:43:54.992000+00:00"
+          "published": "2026-12-18T11:58:23.850000+00:00"
         }
       ]
     },
     "physicsx": {
       "market": "international",
-      "checkedAt": "2026-12-17T13:20:09.509617+00:00",
+      "checkedAt": "2026-12-18T12:56:13.144980+00:00",
       "jobs": [
         {
           "title": "Simulation Engineer: FEA & Multi body simulation",
@@ -152,7 +152,7 @@
     },
     "constructorknowledgelabs": {
       "market": "international",
-      "checkedAt": "2026-12-17T13:20:09.406665+00:00",
+      "checkedAt": "2026-12-18T12:56:13.148913+00:00",
       "jobs": [
         {
           "title": "Data Analyst",
@@ -182,7 +182,7 @@
     },
     "root-access": {
       "market": "international",
-      "checkedAt": "2026-12-17T13:20:09.426260+00:00",
+      "checkedAt": "2026-12-18T12:56:13.241022+00:00",
       "jobs": [
         {
           "title": "Machine Learning Engineer (Physics-based)",
