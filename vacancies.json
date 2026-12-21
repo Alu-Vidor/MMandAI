@@ -2,38 +2,54 @@
   "sources": {
     "hh-ml": {
       "market": "ru",
-      "checkedAt": "2026-12-20T12:31:18.462042+00:00",
+      "checkedAt": "2026-12-21T15:39:46.684902+00:00",
       "jobs": [
         {
-          "title": "ML - engineer",
-          "organization": "Future Crew",
+          "title": "ML Engineer/Data Scientist",
+          "organization": "Бэнкс Софт Системс",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140606323",
+          "url": "https://hh.ru/vacancy/140904933",
           "field": "ml",
-          "published": "2026-12-20T08:53:25.805000+00:00"
+          "published": "2026-12-21T13:58:48.196000+00:00"
         },
         {
-          "title": "ML/LLM Engineer – AI Agents",
-          "organization": "Bitmanager",
+          "title": "ML Engineer",
+          "organization": "Aston",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140603769",
+          "url": "https://hh.ru/vacancy/140902767",
           "field": "ml",
-          "published": "2026-12-20T08:17:51.146000+00:00"
+          "published": "2026-12-21T13:44:35.212000+00:00"
         },
         {
-          "title": "DS\\ML Инженер",
-          "organization": "РНПК",
+          "title": "Старший разработчик CV/ML (Computer Vision Engineer)",
+          "organization": "НПО ПКРВ-Иннополис",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139671287",
+          "url": "https://hh.ru/vacancy/140125053",
           "field": "ml",
-          "published": "2026-12-20T07:30:26.604000+00:00"
+          "published": "2026-12-21T13:04:57.879000+00:00"
         }
       ]
     },
     "hh-model": {
       "market": "ru",
-      "checkedAt": "2026-12-20T12:31:18.502408+00:00",
+      "checkedAt": "2026-12-21T15:39:46.745130+00:00",
       "jobs": [
+        {
+          "title": "Инженер-программист (математическое моделирование)",
+          "organization": "ФГУП Центральный научно-исследовательский институт химии и механики",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/133465940",
+          "field": "model",
+          "published": "2026-12-21T10:55:47.569000+00:00"
+        },
+        {
+          "title": "Ведущий инженер-химик (математическое моделирование)",
+          "organization": "Титан, Группа компаний",
+          "location": "Омск",
+          "url": "https://hh.ru/vacancy/139640845",
+          "field": "model",
+          "published": "2026-12-21T04:13:05.512000+00:00"
+        },
         {
           "title": "Инженер программист-алгоритмист(Математическое моделирование,С++,Python,Linux,Matlab)",
           "organization": "РОСКОСМОС",
@@ -41,88 +57,72 @@
           "url": "https://hh.ru/vacancy/134332446",
           "field": "model",
           "published": "2026-12-15T13:03:43.275000+00:00"
-        },
-        {
-          "title": "Главный специалист отдела математического моделирования",
-          "organization": "Газпром, Главное Управление Охраны",
-          "location": "Санкт-Петербург",
-          "url": "https://hh.ru/vacancy/139461316",
-          "field": "model",
-          "published": "2026-12-15T05:33:44.988000+00:00"
-        },
-        {
-          "title": "Эксперт по по математическому моделированию технологических процессов (DEM)",
-          "organization": "Группа НЛМК Эксперты и руководители",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/140461815",
-          "field": "model",
-          "published": "2026-12-14T14:50:16.743000+00:00"
         }
       ]
     },
     "hh-data": {
       "market": "ru",
-      "checkedAt": "2026-12-20T12:31:18.474467+00:00",
+      "checkedAt": "2026-12-21T15:39:46.692571+00:00",
       "jobs": [
         {
-          "title": "GenAI LLM инженер / Аналитик данных middle / RAG + Python + SQL / Инженер данных",
-          "organization": "Мейджерпак Рус",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/139169792",
+          "title": "Аналитик данных",
+          "organization": "ГБУ Мособлмедсервис",
+          "location": "Подольск (Московская область)",
+          "url": "https://hh.ru/vacancy/139792297",
           "field": "data",
-          "published": "2026-12-20T11:43:49.726000+00:00"
+          "published": "2026-12-21T15:15:14.188000+00:00"
         },
         {
-          "title": "Менеджер (Аналитик данных со знанием SQL)",
-          "organization": "Сбер для экспертов",
-          "location": "Ставрополь",
-          "url": "https://hh.ru/vacancy/139893496",
+          "title": "Аналитик данных в области сметного дела",
+          "organization": "Главгосэкспертиза России",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/139765265",
           "field": "data",
-          "published": "2026-12-20T08:07:53.276000+00:00"
+          "published": "2026-12-21T14:15:52.994000+00:00"
         },
         {
           "title": "Аналитик данных",
-          "organization": "Сбер для экспертов",
-          "location": "Нижний Новгород",
-          "url": "https://hh.ru/vacancy/139642918",
+          "organization": "ROSSKO",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/140711641",
           "field": "data",
-          "published": "2026-12-20T08:01:20.615000+00:00"
+          "published": "2026-12-21T13:40:27.033000+00:00"
         }
       ]
     },
     "hh-education": {
       "market": "ru",
-      "checkedAt": "2026-12-20T12:31:18.551483+00:00",
+      "checkedAt": "2026-12-21T15:39:46.809990+00:00",
       "jobs": [
         {
-          "title": "Учитель математики",
-          "organization": "МОУ Средняя школа № 3 Тракторозаводского района Волгограда",
-          "location": "Волгоград",
-          "url": "https://hh.ru/vacancy/140678710",
+          "title": "Преподаватель математики",
+          "organization": "АНО ПО Колледж Мировой Экономики и Передовых Технологий (КМЭПТ)",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/140129184",
           "field": "education",
-          "published": "2026-12-20T12:02:34.527000+00:00"
+          "published": "2026-12-21T14:41:04.523000+00:00"
         },
         {
           "title": "Учитель математики",
-          "organization": "БОУ г.Омска Средняя Общеобразовательная Школа №44 им. А.В.Салугина",
-          "location": "Омск",
-          "url": "https://hh.ru/vacancy/140812891",
+          "organization": "ГБОУ г. Москвы «Школа № 1506»",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/140905652",
           "field": "education",
-          "published": "2026-12-20T11:16:37.855000+00:00"
+          "published": "2026-12-21T14:23:58.354000+00:00"
         },
         {
-          "title": "Преподаватель (учитель/репетитор) математики",
-          "organization": "АНО ДО Репетитор-Центр Класс",
-          "location": "Пермь",
-          "url": "https://hh.ru/vacancy/140259992",
+          "title": "Учитель математики",
+          "organization": "МБОУ Школа № 150 Имени Героя Советского Союза В.И.Чудайкина",
+          "location": "Самара",
+          "url": "https://hh.ru/vacancy/140904377",
           "field": "education",
-          "published": "2026-12-20T11:08:16.935000+00:00"
+          "published": "2026-12-21T13:51:18.615000+00:00"
         }
       ]
     },
     "physicsx": {
       "market": "international",
-      "checkedAt": "2026-12-20T12:31:18.641623+00:00",
+      "checkedAt": "2026-12-21T15:39:46.772347+00:00",
       "jobs": [
         {
           "title": "Simulation Engineer: FEA & Multi body simulation",
@@ -152,7 +152,7 @@
     },
     "constructorknowledgelabs": {
       "market": "international",
-      "checkedAt": "2026-12-20T12:31:18.639001+00:00",
+      "checkedAt": "2026-12-21T15:39:46.776835+00:00",
       "jobs": [
         {
           "title": "Data Analyst",
@@ -182,7 +182,7 @@
     },
     "root-access": {
       "market": "international",
-      "checkedAt": "2026-12-20T12:31:18.594484+00:00",
+      "checkedAt": "2026-12-21T15:39:46.827420+00:00",
       "jobs": [
         {
           "title": "Machine Learning Engineer (Physics-based)",
