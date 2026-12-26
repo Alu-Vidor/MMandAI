@@ -2,37 +2,37 @@
   "sources": {
     "hh-ml": {
       "market": "ru",
-      "checkedAt": "2026-12-25T13:58:21.386724+00:00",
+      "checkedAt": "2026-12-26T13:21:01.204390+00:00",
       "jobs": [
         {
-          "title": "ML Engineer (ML/LLM, AI-агенты для MedTech)",
-          "organization": "Лучи",
+          "title": "ML-инженер",
+          "organization": "НМГТЕХ",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139840877",
+          "url": "https://hh.ru/vacancy/139878485",
           "field": "ml",
-          "published": "2026-12-25T13:46:27.630000+00:00"
+          "published": "2026-12-26T09:22:06.950000+00:00"
         },
         {
-          "title": "ML-инженер в VK Рекламу",
-          "organization": "VK, AI VK",
+          "title": "ML - engineer",
+          "organization": "Future Crew",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140319411",
+          "url": "https://hh.ru/vacancy/140606323",
           "field": "ml",
-          "published": "2026-12-25T13:38:42.234000+00:00"
+          "published": "2026-12-26T08:53:25.805000+00:00"
         },
         {
-          "title": "Middle+ Machine Learning Engineer (ML Infrastructure & Highload)",
-          "organization": "Сбер. IT",
+          "title": "ML/LLM Engineer – AI Agents",
+          "organization": "Bitmanager",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/140147417",
+          "url": "https://hh.ru/vacancy/140603769",
           "field": "ml",
-          "published": "2026-12-25T13:35:41.999000+00:00"
+          "published": "2026-12-26T08:17:51.146000+00:00"
         }
       ]
     },
     "hh-model": {
       "market": "ru",
-      "checkedAt": "2026-12-25T13:58:21.311143+00:00",
+      "checkedAt": "2026-12-26T13:21:01.364180+00:00",
       "jobs": [
         {
           "title": "Главный специалист отдела математического моделирования",
@@ -62,68 +62,76 @@
     },
     "hh-data": {
       "market": "ru",
-      "checkedAt": "2026-12-25T13:58:21.528876+00:00",
+      "checkedAt": "2026-12-26T13:21:01.225522+00:00",
       "jobs": [
         {
-          "title": "Аналитик данных",
-          "organization": "S7 Group",
+          "title": "GenAI LLM инженер / Аналитик данных middle / RAG + Python + SQL / Инженер данных",
+          "organization": "Мейджерпак Рус",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/141104294",
+          "url": "https://hh.ru/vacancy/139169792",
           "field": "data",
-          "published": "2026-12-25T13:40:50.266000+00:00"
+          "published": "2026-12-26T11:43:49.726000+00:00"
         },
         {
-          "title": "Ведущий аналитик данных",
-          "organization": "СИНЕРГИЯ",
+          "title": "Главный Аналитик данных в Департамент рисков",
+          "organization": "Росагролизинг",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/139442198",
+          "url": "https://hh.ru/vacancy/141043730",
           "field": "data",
-          "published": "2026-12-25T13:38:30.336000+00:00"
+          "published": "2026-12-26T08:32:04.345000+00:00"
         },
         {
-          "title": "Аналитик данных",
-          "organization": "Лоция",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/139630279",
+          "title": "Менеджер (Аналитик данных со знанием SQL)",
+          "organization": "Сбер для экспертов",
+          "location": "Ставрополь",
+          "url": "https://hh.ru/vacancy/139893496",
           "field": "data",
-          "published": "2026-12-25T12:01:38.008000+00:00"
+          "published": "2026-12-26T08:07:53.276000+00:00"
         }
       ]
     },
     "hh-education": {
       "market": "ru",
-      "checkedAt": "2026-12-25T13:58:21.353505+00:00",
+      "checkedAt": "2026-12-26T13:21:01.221395+00:00",
       "jobs": [
         {
-          "title": "Преподаватель математики и информатики",
-          "organization": "Школа программирования и робототехники IT robotics",
+          "title": "Преподаватель математики (ЕГЭ) в образовательный проект",
+          "organization": "Карелина Евгения Максимовна",
           "location": "Москва",
-          "url": "https://hh.ru/vacancy/141103168",
+          "url": "https://hh.ru/vacancy/140086174",
           "field": "education",
-          "published": "2026-12-25T12:45:07.049000+00:00"
+          "published": "2026-12-26T12:43:57.214000+00:00"
+        },
+        {
+          "title": "Учитель математики (на 2027-2028 учебный год)",
+          "organization": "АНОО Областная гимназия им. Примакова",
+          "location": "Москва",
+          "url": "https://hh.ru/vacancy/140400307",
+          "field": "education",
+          "published": "2026-12-26T12:33:13.749000+00:00"
         },
         {
           "title": "Учитель математики",
-          "organization": "МОУ Средняя школа № 3 Тракторозаводского района Волгограда",
-          "location": "Волгоград",
-          "url": "https://hh.ru/vacancy/140678710",
+          "organization": "Фонд Талант и успех. Президентский Лицей «Сириус»",
+          "location": "Сочи",
+          "url": "https://hh.ru/vacancy/138657959",
           "field": "education",
-          "published": "2026-12-25T12:37:30.878000+00:00"
-        },
-        {
-          "title": "Учитель математики в Онлайн-Школу №1",
-          "organization": "Онлайн-школа №1",
-          "location": "Москва",
-          "url": "https://hh.ru/vacancy/139837726",
-          "field": "education",
-          "published": "2026-12-25T12:26:10.234000+00:00"
+          "published": "2026-12-26T12:09:17.406000+00:00"
         }
       ]
     },
     "physicsx": {
       "market": "international",
-      "checkedAt": "2026-12-25T13:58:21.391584+00:00",
+      "checkedAt": "2026-12-26T13:21:01.310421+00:00",
       "jobs": [
+        {
+          "title": "Senior Research Machine Learning Engineer - Large Physics Models",
+          "organization": "PhysicsX",
+          "location": "New York, United States",
+          "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4789202101",
+          "field": "ml",
+          "published": null
+        },
         {
           "title": "Data Scientist",
           "organization": "PhysicsX",
@@ -139,20 +147,12 @@
           "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4989941101",
           "field": "model",
           "published": null
-        },
-        {
-          "title": "Senior Simulation Engineer - Electromagnetics Specialist",
-          "organization": "PhysicsX",
-          "location": "New York",
-          "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4952597101",
-          "field": "model",
-          "published": null
         }
       ]
     },
     "constructorknowledgelabs": {
       "market": "international",
-      "checkedAt": "2026-12-25T13:58:21.390801+00:00",
+      "checkedAt": "2026-12-26T13:21:01.308464+00:00",
       "jobs": [
         {
           "title": "Data Analyst",
@@ -182,7 +182,7 @@
     },
     "root-access": {
       "market": "international",
-      "checkedAt": "2026-12-25T13:58:21.438380+00:00",
+      "checkedAt": "2026-12-26T13:21:01.365274+00:00",
       "jobs": [
         {
           "title": "Machine Learning Engineer (Physics-based)",
